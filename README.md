@@ -45,3 +45,9 @@ Betik konu sırasını `HelpScreen.kt` içindeki `HelpTopic` listesinden, metinl
 Yerelde `python3 -m http.server` ile aç; bağlantıları, başlık sırasını, "Ana içeriğe geç" bağlantısını ve dil seçimini iki dilde dene. Semih değişen metinleri baştan sona dinler ve onaylar. `main`'e push canlı yayındır (GitHub Pages); onaysız push yapılmaz. Push sonrası yeni sayfaları canlı sitede aç.
 
 Siteye kişisel veri girmez: testçi adı, cihaz ayrıntısı ya da açık iş kaydı yazılmaz. İç iş takibi uygulama deposunda kalır.
+
+## Rehberler ve duyurular
+
+`rehberler/` ve `en/guides/` altında Android ve TalkBack rehberleri ile geliştirilen uygulamaların duyuruları yer alır. Her yazı kendi klasöründe `index.html` olarak durur; liste sayfası (`rehberler/index.html`, `en/guides/index.html`) ve ana sayfadaki "Son gelişmeler" kartı yeni yazıyla güncellenir. Türkçe ve İngilizce yazı aynı yapıda ve aynı yayında çıkar. Her rehberde hangi telefonda ve Android sürümünde denendiği yazılır.
+
+Üst menüde altı bağlantı vardır; yeni sayfa da aynı menüyü taşır. Yardım sayfalarının menüsü `tools/build_help_pages.py` içindedir. Sitenin iç kayıtları ve taslakları ayrı, gizli bir depoda tutulur. `_config.yml`, README'yi ve `tools/` klasörünü yayından çıkarır.
